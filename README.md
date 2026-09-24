@@ -1,4 +1,4 @@
-# Companion Version 2.0.44.634 Windows 
+# Companion Version 2.1.58.360 Windows
 
 Companion is the bridge between Socket Mobile barcode scanners / RFID-NFC readers and any application integrating a CaptureSDK that supports the Windows platform, e.g. [C# CaptureSDK](https://github.com/SocketMobile/csharp-capturesdk). It must be installed on the Windows host before a CaptureSDK-enabled application can connect to a Socket Mobile device.
 
@@ -8,18 +8,17 @@ The installation of Companion installs tools to manage communications with Socke
 
 The device compatibility shows devices available for any CaptureSDK-enabled application.
 
-|                    Devices                     | 2.0 |
-| :--------------------------------------------: | :-: |
-|                    **S320**                    | ✅  |
-|                 **M930/M940**                  | ✅  |
-|        **SocketCam C820[UWP/MAUI-Net9]**       | ✅  |
-|               **S720/D720/S820**               | ✅  |
-|   **S550, and all older barcode scanners**     | ✅  |
-|                    **S370**                    | ✅  |
-|                    **M963**                    | ✅  |
-|                    **S721**                    | ✅  |
-
-Note: The 32-bit build of Companion does not support Bluetooth LE devices such as the S320, S370, S550 and S721.
+|                    Devices                     | < 2.0 | 2.0 | 2.1 |
+| :--------------------------------------------: | :---: | :-: | :-: |
+|                    **S320**                    |  ✅  | ✅  | ✅ |
+|                 **M930/M940**                  |  ✅  | ✅  | ✅ |
+|        **SocketCam C820[UWP/MAUI-Net9]**       |  ✅  | ✅  | ✅ |
+|               **S720/D720/S820**               |  ✅  | ✅  | ✅ |
+|   **S550, and all older barcode scanners**     |  ✅  | ✅  | ✅ |
+|                    **S370**                    |  ✅  | ✅  | ✅ |
+|                    **M963**                    |  ✅  | ✅  | ✅ |
+|                    **S721**                    |  ✅  | ✅  | ✅ |
+|           **SM Link and Magic Dock**           |  ❌  | ❌  | ✅ |
 
 ## What the Companion App Does
 
@@ -38,7 +37,6 @@ Choose the build matching your Windows architecture:
 
 - **x64** — recommended, supports Bluetooth LE devices.
 - **ARM64** — for Windows on ARM devices, supports Bluetooth LE devices.
-- **x86 (32-bit)** — legacy, does not support Bluetooth LE devices.
 
 ## Getting Started
 
