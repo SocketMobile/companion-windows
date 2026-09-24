@@ -2,6 +2,40 @@
 
 This file tracks released versions of Companion on Windows.
 
+## Version 2.1.58.360
+
+### New
+
+  * Added SM Link support
+
+  * Added Power State event subscription to connected Bluetooth LE scanners. Event triggers when the power source changes (on battery, on AC)
+
+  * Added Get Power State Capture property support for Bluetooth LE scanners
+
+  * Added "SM Link" / "Magic Dock" tab in Companion. Shows upon connection
+
+  * Added a service connection status indicator in Companion app (bottom left)
+
+
+
+### Improvements
+
+  * Updated Companion services lifecycles through S0, S3, and S4 sleep states
+  
+  * Removed legacy x86 (32-bit) Companion version
+
+
+
+### Bug fixes
+
+  * Fixed S370 double device removal when calling the Capture property kRemoveDevice
+
+  * Fixed "Pair Bluetooth Device" button in Companion that was not showing Windows' Bluetooth Device Picker
+
+  * Fixed scanner/reader firmware version encoding
+
+
+
 ## Version 2.0.44.634
 
 ### New
