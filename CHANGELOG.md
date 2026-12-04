@@ -2,6 +2,24 @@
 
 This file tracks released versions of Companion on Windows.
 
+## Version 4.3.54
+
+### New
+
+  * New UI design to match iOS and Android Companion app. The old design is still available on both GitHub and Socket Mobile's website. See **Installation** in the `README.md` and look for version `2.1.58.360`
+
+
+
+### Improvements
+
+  * N/A
+
+
+### Bug fixes
+
+  * N/A
+
+
 ## Version 2.1.58.360
 
 ### New
